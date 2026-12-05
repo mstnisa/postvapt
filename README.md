@@ -78,9 +78,9 @@ More screens in the [User Manual](USER_MANUAL.md#5-a-tour-of-the-screens).
 
 | Platform | File |
 |---|---|
-| Windows 10/11 (64-bit) | `postvapt-0.1.4-windows-x86_64.zip` |
-| Linux (64-bit: Ubuntu 24.04+, Debian 13+, Fedora 39+; older Linux: use Docker) | `postvapt-0.1.4-linux-x86_64.zip` |
-| Docker (any Linux server) | `postvapt-0.1.4-docker.tar.gz` |
+| Windows 10/11 (64-bit) | [postvapt-0.1.4-windows-x86_64.zip](https://github.com/mstnisa/postvapt/releases/download/v0.1.4/postvapt-0.1.4-windows-x86_64.zip) |
+| Linux (64-bit: Ubuntu 24.04+, Debian 13+, Fedora 39+; older Linux: use Docker) | [postvapt-0.1.4-linux-x86_64.zip](https://github.com/mstnisa/postvapt/releases/download/v0.1.4/postvapt-0.1.4-linux-x86_64.zip) |
+| Docker (any Linux server) | [postvapt-0.1.4-docker.tar.gz](https://github.com/mstnisa/postvapt/releases/download/v0.1.4/postvapt-0.1.4-docker.tar.gz) |
 
 Installation for each platform: [User Manual, section 4](USER_MANUAL.md#4-install-postvapt-in-5-minutes).
 
