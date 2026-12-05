@@ -45,6 +45,8 @@ every task explained step by step, with pictures.
   and which face the internet; priorities follow.
 - **Track progress, scan after scan.** New, persisting, fixed and reappeared
   findings are found automatically, with SLA deadlines that never reset.
+- **See where the risk sits.** A risk map groups hosts by exposure and replays
+  your progress from first scan to today (coming in the next release).
 - **Proof, not promises.** Safe one-click retests confirm a fix before it is
   closed.
 - **Audit-ready in one click.** An evidence pack mapped to PCI DSS v4.0 and

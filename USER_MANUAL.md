@@ -227,6 +227,21 @@ Below them:
 Buttons: **Import scan** (add a new report) and **Export evidence pack**
 (create the compliance report).
 
+### Risk map: where the risk sits
+
+![Risk map](docs/images/15-risk-map.png)
+
+*Coming in the next release.*
+
+Every host appears as a card, grouped by where it sits: **Internet-facing**,
+**Internal** or **Isolated** (set on the **Assets** page). The coloured label
+shows the host's most urgent open priority; a green card has no open findings
+left. Click a card to see that host's findings.
+
+**Replay progress** starts every host as it was when first found, then moves
+each one to today, while the numbers at the top count down. Use it to show
+managers or auditors how far remediation has come.
+
 ### Findings: the full list
 
 ![Findings](docs/images/02-findings.png)
